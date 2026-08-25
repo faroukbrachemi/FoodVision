@@ -1,3 +1,5 @@
+
+
 # Food Vision :hamburger: :camera:
 
 
@@ -45,10 +47,9 @@ At first glance the files in the repo may look intimidating and overwhelming. To
 * `app.py`  : Our Food Vision app built using Streamlit
 * `utils.py`  : Some of used fuctions in  `app.py`
 * `foodvisiongithub.ipynb`  :  Notebook used to train the model
-* `model/`  : Contains all the models used as *.hfd5* files
+* `model/`  : Contains all the models used as *.hdf5* files
 * `requirements.txt`  : List of required dependencies required to run `app.py`
 * `extras/`  : contains images and files used to write this README File
 
 
 ######                                             *Inspired by* **[Daniel Bourke's Course](https://github.com/mrdbourke/tensorflow-deep-learning/)**
-
